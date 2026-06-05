@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>🌈 SmartUI</h2>
+
+        <button onclick="showSection('home')">Dashboard</button>
+        <button onclick="showSection('stats')">Analytics</button>
+        <button onclick="showSection('profile')">Profile</button>
+        <button onclick="toggleMode()">🌙 Mode</button>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- DASHBOARD -->
+        <div id="home" class="section">
+            <h1>Dashboard</h1>
+
+            <div class="cards">
+                <div class="card">🔥 Points: <span id="points">0</span></div>
+                <div class="card">🎯 Goals: <span id="goals">0</span></div>
+                <div class="card">📊 Tasks: <span id="tasks">0</span></div>
+            </div>
+
+            <button onclick="addData()">Add Activity</button>
+        </div>
+
+        <!-- ANALYTICS -->
+        <div id="stats" class="section hidden">
+            <h1>Analytics</h1>
+            <canvas id="myChart"></canvas>
+        </div>
+
+        <!-- PROFILE -->
+        <div id="profile" class="section hidden">
+            <h1>User Profile</h1>
+            <div class="card">👤 Name: Bhavana</div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
